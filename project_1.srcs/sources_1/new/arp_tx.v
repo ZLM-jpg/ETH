@@ -71,8 +71,17 @@ module arp_tx#(
 //----------对以太网帧头的内容进行赋值
 always @(*) begin
     if(cur_stat == IDLE)
-        eth_arp_reg[] = 
+        eth_arp_reg[0] = 
+        eth_arp_reg[0]
+        eth_arp_reg[0]
+        eth_arp_reg[0]
+        eth_arp_reg[0]
 
+        eth_arp_reg[0]
+        eth_arp_reg[0]
+        eth_arp_reg[0]
+        eth_arp_reg[0]
+        eth_arp_reg[0]
 
 
 
