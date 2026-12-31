@@ -1,0 +1,15 @@
+# 忽略一切
+*
+
+# 但是保留所有目录
+!*/
+
+# 只保留 .v 源文件
+!*.v
+
+# 放行 project_1.srcs 下的源码
+!/project_1.srcs/
+!/project_1.srcs/**/*.v
+
+# 放行 .gitignore 自身
+!.gitignore
